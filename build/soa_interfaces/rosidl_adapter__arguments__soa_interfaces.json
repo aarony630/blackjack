@@ -1,0 +1,10 @@
+{
+  "package_name": "soa_interfaces",
+  "non_idl_tuples": [
+    "/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_interfaces:action/Gripper.action",
+    "/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_interfaces:action/MoveToJointStates.action",
+    "/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_interfaces:srv/SwitchController.srv",
+    "/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_interfaces:srv/SavePose.srv",
+    "/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_interfaces:srv/SaveJointStates.srv"
+  ]
+}

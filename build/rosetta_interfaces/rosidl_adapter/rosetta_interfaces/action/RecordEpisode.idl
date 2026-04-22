@@ -1,0 +1,50 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from rosetta_interfaces/action/RecordEpisode.action
+// generated code does not contain a copyright notice
+
+
+module rosetta_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct RecordEpisode_Goal {
+      @verbatim (language="comment", text=
+        "Description of this demonstration episode")
+      string prompt;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct RecordEpisode_Result {
+      @verbatim (language="comment", text=
+        "Whether recording completed successfully")
+      boolean success;
+
+      @verbatim (language="comment", text=
+        "Error details or success info")
+      string message;
+
+      @verbatim (language="comment", text=
+        "Path to the recorded rosbag")
+      string bag_path;
+
+      @verbatim (language="comment", text=
+        "Total messages captured")
+      int32 messages_written;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct RecordEpisode_Feedback {
+      @verbatim (language="comment", text=
+        "Time until auto-stop (from max_duration param)")
+      int32 seconds_remaining;
+
+      @verbatim (language="comment", text=
+        "Messages captured so far (confirms data flow)")
+      int32 messages_written;
+
+      @verbatim (language="comment", text=
+        "Current state: \"recording\", etc.")
+      string status;
+    };
+  };
+};

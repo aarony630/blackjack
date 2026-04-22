@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from soa_interfaces/srv/SavePose.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+
+module soa_interfaces {
+  module srv {
+    struct SavePose_Request {
+      @verbatim (language="comment", text=
+        "Path to CSV file to append pose; if empty, pose is not saved")
+      string csv_path;
+    };
+    struct SavePose_Response {
+      boolean success;
+
+      geometry_msgs::msg::Pose pose;
+    };
+  };
+};

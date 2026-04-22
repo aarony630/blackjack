@@ -1,0 +1,2 @@
+[console_scripts]
+hand_eye_calibration = hand_eye_calibration.node:main

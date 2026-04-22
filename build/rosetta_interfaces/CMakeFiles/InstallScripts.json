@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ubuntu/techin517/build/rosetta_interfaces/cmake_install.cmake",
+		"/home/ubuntu/techin517/build/rosetta_interfaces/rosetta_interfaces__py/cmake_install.cmake",
+		"/home/ubuntu/techin517/build/rosetta_interfaces/rosetta_interfaces__rs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

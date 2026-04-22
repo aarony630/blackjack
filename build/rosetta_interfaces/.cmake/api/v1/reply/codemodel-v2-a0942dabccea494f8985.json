@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-56e35918de83b8da345f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "rosetta_interfaces__py",
+					"jsonFile" : "directory-rosetta_interfaces__py-b87de0402791ecf90656.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ubuntu/techin517/build/rosetta_interfaces/rosetta_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "rosetta_interfaces__rs",
+					"jsonFile" : "directory-rosetta_interfaces__rs-33f39d2bf3fc8956b993.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ubuntu/techin517/build/rosetta_interfaces/rosetta_interfaces__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "rosetta_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_rosetta_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_rosetta_interfaces_egg-be9250656ef06dd85cd3.json",
+					"name" : "ament_cmake_python_build_rosetta_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_rosetta_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_rosetta_interfaces-8b9d128fc59d293dd7a9.json",
+					"name" : "ament_cmake_python_copy_rosetta_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces-f89eacef66dc9aa35cbc.json",
+					"name" : "rosetta_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__cpp-37ad205ea7488ed28666.json",
+					"name" : "rosetta_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "rosetta_interfaces__py::@27d724023af9fa9a320e",
+					"jsonFile" : "target-rosetta_interfaces__py-915985f86619fa281d0f.json",
+					"name" : "rosetta_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_generator_c-9999d6f3f96583556469.json",
+					"name" : "rosetta_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_generator_py-5a2244bbcc08edea7f5c.json",
+					"name" : "rosetta_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_c-3f8bcb95f4b79f87ff20.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_c__pyext-9c93761c4638fb68aeb3.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_cpp-c929103c8c9df9955d12.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_fastrtps_c-f3cf681c4af52c4a5def.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_fastrtps_c__pyext-72d5d8bdfc038e3766c3.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_fastrtps_cpp-7adb363546ce43914a29.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_introspection_c-9044e0f0ed42212a2f67.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_introspection_c__pyext-823f3dd7e148b8cec859.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces__rosidl_typesupport_introspection_cpp-377ca31131d8405321ed.json",
+					"name" : "rosetta_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "rosetta_interfaces__rs::@a5de2f28eabdfcccaddd",
+					"jsonFile" : "target-rosetta_interfaces__rs-b333889c9e961d42400d.json",
+					"name" : "rosetta_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosetta_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosetta_interfaces_uninstall-47f4345422cf3f3115f9.json",
+					"name" : "rosetta_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-3862970e39a953c6c49b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/techin517/build/rosetta_interfaces",
+		"source" : "/home/ubuntu/techin517/ros2_ws/src/rosetta_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

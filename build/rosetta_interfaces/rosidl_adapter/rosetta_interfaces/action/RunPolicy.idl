@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from rosetta_interfaces/action/RunPolicy.action
+// generated code does not contain a copyright notice
+
+
+module rosetta_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct RunPolicy_Goal {
+      @verbatim (language="comment", text=
+        "Task description for policy execution")
+      string prompt;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct RunPolicy_Result {
+      @verbatim (language="comment", text=
+        "Whether policy execution completed successfully")
+      boolean success;
+
+      @verbatim (language="comment", text=
+        "Error details or success info")
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct RunPolicy_Feedback {
+      @verbatim (language="comment", text=
+        "Total actions published so far")
+      uint32 published_actions;
+
+      @verbatim (language="comment", text=
+        "Current action queue depth")
+      uint32 queue_depth;
+
+      @verbatim (language="comment", text=
+        "Current state: \"executing\", etc.")
+      string status;
+    };
+  };
+};

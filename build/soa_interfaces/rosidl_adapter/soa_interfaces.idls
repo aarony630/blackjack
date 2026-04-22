@@ -1,0 +1,5 @@
+/home/ubuntu/techin517/build/soa_interfaces/rosidl_adapter/soa_interfaces:action/Gripper.idl
+/home/ubuntu/techin517/build/soa_interfaces/rosidl_adapter/soa_interfaces:action/MoveToJointStates.idl
+/home/ubuntu/techin517/build/soa_interfaces/rosidl_adapter/soa_interfaces:srv/SwitchController.idl
+/home/ubuntu/techin517/build/soa_interfaces/rosidl_adapter/soa_interfaces:srv/SavePose.idl
+/home/ubuntu/techin517/build/soa_interfaces/rosidl_adapter/soa_interfaces:srv/SaveJointStates.idl

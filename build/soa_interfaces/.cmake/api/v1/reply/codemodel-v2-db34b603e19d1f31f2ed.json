@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-361c65db746e64934d95.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "soa_interfaces__py",
+					"jsonFile" : "directory-soa_interfaces__py-7e55a161c5ad9e02fce0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ubuntu/techin517/build/soa_interfaces/soa_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "soa_interfaces__rs",
+					"jsonFile" : "directory-soa_interfaces__rs-061ea6c808154ad72558.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ubuntu/techin517/build/soa_interfaces/soa_interfaces__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "soa_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_soa_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_soa_interfaces_egg-e742ea0fbededf999187.json",
+					"name" : "ament_cmake_python_build_soa_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_soa_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_soa_interfaces-95f9421ac2eb7aa06133.json",
+					"name" : "ament_cmake_python_copy_soa_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces-be8c37b0d63e009779d1.json",
+					"name" : "soa_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__cpp-048a0e02c6a3c6d7abd1.json",
+					"name" : "soa_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "soa_interfaces__py::@083c23320374fec36c7a",
+					"jsonFile" : "target-soa_interfaces__py-b87cb7e8f27499665c8d.json",
+					"name" : "soa_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_generator_c-ad5fb542096ec6b6245b.json",
+					"name" : "soa_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_generator_py-af1770045a91c718cece.json",
+					"name" : "soa_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_c-53556761947972ba51b2.json",
+					"name" : "soa_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_c__pyext-44bf275988fc948117cb.json",
+					"name" : "soa_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_cpp-7a282001560170287f22.json",
+					"name" : "soa_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_fastrtps_c-6ffb07e14c2acac793e4.json",
+					"name" : "soa_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_fastrtps_c__pyext-d40ac507bd7167185599.json",
+					"name" : "soa_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_fastrtps_cpp-1c82e13f733561176fc2.json",
+					"name" : "soa_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_introspection_c-825ec5d9223bd1cf9652.json",
+					"name" : "soa_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_introspection_c__pyext-d7f0230c553c56e1a400.json",
+					"name" : "soa_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces__rosidl_typesupport_introspection_cpp-d60e9d98cca8bd35dd7c.json",
+					"name" : "soa_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "soa_interfaces__rs::@787be5f1de9a89dbfbc7",
+					"jsonFile" : "target-soa_interfaces__rs-3e12aa717664aa955cbb.json",
+					"name" : "soa_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soa_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soa_interfaces_uninstall-9982bfdd38a0b044a920.json",
+					"name" : "soa_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bc3ea8b0f04b5030f6b9.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/techin517/build/soa_interfaces",
+		"source" : "/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

@@ -1,0 +1,10 @@
+{
+  "package_name": "rosetta_interfaces",
+  "non_idl_tuples": [
+    "/home/ubuntu/techin517/ros2_ws/src/rosetta_interfaces:action/ManageEpisode.action",
+    "/home/ubuntu/techin517/ros2_ws/src/rosetta_interfaces:action/RecordEpisode.action",
+    "/home/ubuntu/techin517/ros2_ws/src/rosetta_interfaces:action/RunPolicy.action",
+    "/home/ubuntu/techin517/ros2_ws/src/rosetta_interfaces:srv/StartRecording.srv",
+    "/home/ubuntu/techin517/ros2_ws/src/rosetta_interfaces:srv/StartHILEpisode.srv"
+  ]
+}

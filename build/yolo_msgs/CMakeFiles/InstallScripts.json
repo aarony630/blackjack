@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ubuntu/techin517/build/yolo_msgs/cmake_install.cmake",
+		"/home/ubuntu/techin517/build/yolo_msgs/yolo_msgs__py/cmake_install.cmake",
+		"/home/ubuntu/techin517/build/yolo_msgs/yolo_msgs__rs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

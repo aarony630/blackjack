@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ubuntu/techin517/build/warehouse_ros_mongo/cmake_install.cmake",
+		"/home/ubuntu/techin517/build/warehouse_ros_mongo/gtest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

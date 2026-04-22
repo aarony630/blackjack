@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from soa_interfaces/srv/SaveJointStates.srv
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/JointState.idl"
+
+module soa_interfaces {
+  module srv {
+    struct SaveJointStates_Request {
+      @verbatim (language="comment", text=
+        "Path to CSV file to append joint states; if empty, states are not saved")
+      string csv_path;
+    };
+    struct SaveJointStates_Response {
+      boolean success;
+
+      sensor_msgs::msg::JointState joint_states;
+    };
+  };
+};

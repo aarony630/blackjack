@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/manage_episode__type_support_c.cpp.o"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/manage_episode__type_support_c.cpp.o.d"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/record_episode__type_support_c.cpp.o"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/record_episode__type_support_c.cpp.o.d"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/run_policy__type_support_c.cpp.o"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/run_policy__type_support_c.cpp.o.d"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_hil_episode__type_support_c.cpp.o"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_hil_episode__type_support_c.cpp.o.d"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_recording__type_support_c.cpp.o"
+  "CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_recording__type_support_c.cpp.o.d"
+  "librosetta_interfaces__rosidl_typesupport_fastrtps_c.pdb"
+  "librosetta_interfaces__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/manage_episode__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/manage_episode__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/record_episode__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/record_episode__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/run_policy__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/action/detail/run_policy__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_hil_episode__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_hil_episode__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_recording__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/rosetta_interfaces/srv/detail/start_recording__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/rosetta_interfaces__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

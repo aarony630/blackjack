@@ -1,0 +1,4 @@
+source;share/soa_interfaces/local_setup.bash
+source;share/soa_interfaces/local_setup.dsv
+source;share/soa_interfaces/local_setup.sh
+source;share/soa_interfaces/local_setup.zsh

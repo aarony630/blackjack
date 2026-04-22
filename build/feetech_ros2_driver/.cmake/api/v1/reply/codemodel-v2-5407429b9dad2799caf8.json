@@ -1,0 +1,149 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-70f4c2f686d84850472c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						6
+					]
+				},
+				{
+					"build" : "feetech_driver",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-feetech_driver-e21e02b8eaae8fd70076.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "feetech_driver",
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "feetech_ros2_driver",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						6
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "feetech_driver",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_generate_version_header__feetech_ros2_driver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_generate_version_header__feetech_ros2_driver-80f7ef0384f38c7e3bf5.json",
+					"name" : "ament_generate_version_header__feetech_ros2_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "communication_protocol::@734a2218608668bf7784",
+					"jsonFile" : "target-communication_protocol-acba5201ac535d5a8443.json",
+					"name" : "communication_protocol",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "demo::@734a2218608668bf7784",
+					"jsonFile" : "target-demo-664231f77703bddd9be5.json",
+					"name" : "demo",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "feetech_ros2_driver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-feetech_ros2_driver-bc8caf7ee870e99ff612.json",
+					"name" : "feetech_ros2_driver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "feetech_ros2_driver_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-feetech_ros2_driver_uninstall-4761c75fc53402c1a671.json",
+					"name" : "feetech_ros2_driver_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "serial_port::@734a2218608668bf7784",
+					"jsonFile" : "target-serial_port-fe7adf6afdbcc4ef8c9c.json",
+					"name" : "serial_port",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-0947f72d7c11aa035795.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/techin517/build/feetech_ros2_driver",
+		"source" : "/home/ubuntu/techin517/ros2_ws/src/soa_ros2/feetech_ros2_driver"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

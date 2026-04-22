@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from soa_interfaces/action/Gripper.action
+// generated code does not contain a copyright notice
+
+
+module soa_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal: target gripper joint position (open ~1.7453, closed ~-0.1745)")
+    struct Gripper_Goal {
+      double target_position;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct Gripper_Result {
+      boolean success;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct Gripper_Feedback {
+      double current_position;
+    };
+  };
+};

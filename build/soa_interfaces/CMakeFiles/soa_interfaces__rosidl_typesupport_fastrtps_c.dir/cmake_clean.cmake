@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/gripper__type_support_c.cpp.o"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/gripper__type_support_c.cpp.o.d"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/move_to_joint_states__type_support_c.cpp.o"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/move_to_joint_states__type_support_c.cpp.o.d"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_joint_states__type_support_c.cpp.o"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_joint_states__type_support_c.cpp.o.d"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_pose__type_support_c.cpp.o"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_pose__type_support_c.cpp.o.d"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/switch_controller__type_support_c.cpp.o"
+  "CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/switch_controller__type_support_c.cpp.o.d"
+  "libsoa_interfaces__rosidl_typesupport_fastrtps_c.pdb"
+  "libsoa_interfaces__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/gripper__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/gripper__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/move_to_joint_states__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/action/detail/move_to_joint_states__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_joint_states__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_joint_states__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_pose__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/save_pose__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/switch_controller__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/soa_interfaces/srv/detail/switch_controller__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/soa_interfaces__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

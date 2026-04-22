@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "rosetta_interfaces__py",
+		"source" : "/home/ubuntu/techin517/build/rosetta_interfaces/rosetta_interfaces__py"
+	}
+}

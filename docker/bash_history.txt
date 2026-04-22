@@ -1,1 +1,166 @@
 source ~/.bashrc
+lerobot-find-port
+sudo chmod a+rw /dev/ttyACM0 && lerobot-calibrate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader
+sudo chmod a+rw /dev/ttyACM1 && lerobot-calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower
+sudo chmod a+rw /dev/video* /dev/ttyACM0 /dev/ttyACM1 && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.cameras='{}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM2 && lerobot-calibrate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM2   --teleop.id=gix-leader4   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader
+sudo chmod a+rw /dev/ttyACM3 && lerobot-calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM3   --robot.id=gix-follower4   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower
+sudo chmod a+rw /dev/ttyACM2 /dev/ttyACM3 && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM2   --teleop.id=gix-leader4   --robot.type=so101_follower   --robot.port=/dev/ttyACM3   --robot.id=gix-follower4   --robot.cameras='{}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM2 /dev/ttyACM3 && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM2   --teleop.id=gix-leader4   --robot.type=so101_follower   --robot.port=/dev/ttyACM3   --robot.id=gix-follower4   --robot.cameras='{}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM0 /dev/ttyACM1 /dev/ttyACM2 /dev/ttyACM3 && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.cameras='{}'   --display_data=false & lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM2   --teleop.id=gix-leader4   --robot.type=so101_follower   --robot.port=/dev/ttyACM3   --robot.id=gix-follower4   --robot.cameras='{}'   --display_data=false
+sudo chmod a+rw /dev/video* /dev/ttyACM*
+lerobot-record --config_path /home/ubuntu/techin517/lerobot/left_deal_face_up_record.yaml
+sudo chmod a+rw /dev/video* /dev/ttyACM*
+
+lerobot-record --config_path /home/ubuntu/techin517/lerobot/left_deal_face_up_record.yaml
+colcon build
+sudo chmod a+rw /dev/ttyACM0 /dev/ttyACM1 /dev/video* && lerobot-record   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --dataset.repo_id=aarony8881/phase1_dealing_left   --dataset.num_episodes=30   --dataset.single_task="deal face up card"   --display_data=false
+sudo chmod a+rw /dev/ttyACM0 /dev/ttyACM1 /dev/video* && lerobot-record   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --dataset.repo_id=aarony8881/phase1_dealing_left   --dataset.num_episodes=30   --dataset.single_task="deal face up card"   --display_data=false
+rm -rf /home/ubuntu/.cache/huggingface/lerobot/aarony8881/phase1_dealing_left && sudo chmod a+rw /dev/ttyACM0 /dev/ttyACM1 /dev/video* && lerobot-record   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --dataset.repo_id=aarony8881/phase1_dealing_left   --dataset.num_episodes=30   --dataset.single_task="deal face up card"   --display_data=false
+sudo chmod a+rw /dev/ttyACM0 /dev/ttyACM1 /dev/video* && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false
+time: 33.48ms (30 Hz)
+time: 33.08ms (30 Hz)
+time: 33.48ms (30 Hz)
+time: 33.08ms (30 Hz)
+    lerobot-find-port
+sudo chmod a+rw /dev/ttyACM2 /dev/ttyACM3 && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM2   --teleop.id=gix-leader4   --robot.type=so101_follower   --robot.port=/dev/ttyACM3   --robot.id=gix-follower4   --robot.cameras='{}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false & lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM2   --teleop.id=gix-leader4   --robot.type=so101_follower   --robot.port=/dev/ttyACM3   --robot.id=gix-follower4   --robot.cameras='{"right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false & lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM2   --teleop.id=gix-leader4   --robot.type=so101_follower   --robot.port=/dev/ttyACM3   --robot.id=gix-follower4   --robot.cameras='{"right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-teleoperate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-teleoperate   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.right_arm_port=/dev/ttyACM2   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-teleoperate   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.right_arm_port=/dev/ttyACM2   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --display_data=false
+[200~sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-record   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.right_arm_port=/dev/ttyACM2   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --dataset.num_episodes=30   --dataset.single_task="draw for player, draw for dealer, draw for player, hold for dealer"   --dataset.push_to_hub=false   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-record   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.right_arm_port=/dev/ttyACM2   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --dataset.num_episodes=30   --dataset.single_task="draw for player, draw for dealer, draw for player, hold for dealer"   --dataset.push_to_hub=false   --display_data=false
+[200~sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-record   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.right_arm_port=/dev/ttyACM2   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --dataset.num_episodes=30   --dataset.single_task="draw for player, draw for dealer, draw for player, hold for dealer"   --dataset.push_to_hub=false   --play_sounds=false   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-record   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.right_arm_port=/dev/ttyACM2   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --dataset.num_episodes=30   --dataset.single_task="draw for player, draw for dealer, draw for player, hold for dealer"   --dataset.push_to_hub=false   --play_sounds=false   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-record   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.left_arm_id=gix-follower3   --robot.right_arm_port=/dev/ttyACM3   --robot.right_arm_id=gix-follower4   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 1920, "height": 1080, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 1920, "height": 1080, "fps": 30}}'   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.left_arm_id=gix-leader3   --teleop.right_arm_port=/dev/ttyACM2   --teleop.right_arm_id=gix-leader4   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --dataset.num_episodes=30   --dataset.single_task="draw for player, draw for dealer, draw for player, hold for dealer"   --dataset.push_to_hub=false   --play_sounds=false   --display_data=false
+sudo chmod a+rw /dev/ttyACM* /dev/video* && lerobot-record   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.left_arm_id=gix-follower3   --robot.right_arm_port=/dev/ttyACM3   --robot.right_arm_id=gix-follower4   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower   --robot.cameras='{"left_wrist": {"type": "opencv", "index_or_path": "/dev/video0", "width": 640, "height": 480, "fps": 30, "fourcc": "MJPG"}, "right_wrist": {"type": "opencv", "index_or_path": "/dev/video2", "width": 640, "height": 480, "fps": 30, "fourcc": "MJPG"}, "overhead": {"type": "opencv", "index_or_path": "/dev/video8", "width": 640, "height": 480, "fps": 30}}'   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0   --teleop.left_arm_id=gix-leader3   --teleop.right_arm_port=/dev/ttyACM2   --teleop.right_arm_id=gix-leader4   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --dataset.num_episodes=30   --dataset.single_task="draw for player, draw for dealer, draw for player, hold for dealer"   --dataset.push_to_hub=false   --play_sounds=false   --display_data=false
+lerobot-train   --policy.type=act   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --output_dir=/home/ubuntu/techin517/data/phase1_dealing/policy   --steps=100000   --batch_size=32   --num_workers=4   --policy.device=cuda   --seed=42
+lerobot-train   --policy.type=act   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --output_dir=/home/ubuntu/techin517/data/phase1_dealing/policy   --steps=100000   --batch_size=32   --num_workers=4   --policy.device=cuda   --seed=42   --push_to_hub=false
+lerobot-train   --policy.type=act   --dataset.repo_id=aarony8881/phase1_dealing   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing   --output_dir=/home/ubuntu/techin517/data/phase1_dealing/policy   --steps=100000   --batch_size=32   --num_workers=4   --policy.device=cuda   --seed=42   --policy.push_to_hub=false
+lerobot-train   --policy.type=act   --dataset.repo_id=aarony8881/right_deal_face_up   --dataset.root=/home/ubuntu/techin517/data/left_deal_face_up   --output_dir=/home/ubuntu/techin517/data/left_deal_face_up/policy   --steps=100000   --batch_size=32   --num_workers=4   --policy.device=cuda   --policy.push_to_hub=false   --seed=42
+[200~rm -rf /home/ubuntu/techin517/data/phase1_dealing
+rm -rf /home/ubuntu/techin517/data/phase1_dealing
+[200~sudo chmod a+rw /dev/ttyACM1 && lerobot-calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower
+sudo chmod a+rw /dev/ttyACM1 && lerobot-calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3   --robot.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/robots/so101_follower
+sudo chmod a+rw /dev/ttyACM0 && lerobot-calibrate   --teleop.type=so101_leader   --teleop.port=/dev/ttyACM0   --teleop.id=gix-leader3   --teleop.calibration_dir=/home/ubuntu/techin517/huggingface/lerobot/calibration/teleoperators/so101_leader
+rm -rf /home/ubuntu/techin517/data/phase1_dealing
+nvida_sim
+nvidia-smi
+lerobot-eval   --policy.path=/home/ubuntu/techin517/data/phase1_dealing/policy/checkpoints/100000/pretrained_model   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.left_arm_id=gix-follower3   --robot.right_arm_id=gix-follower4   --robot.cameras.wrist_left.type=opencv   --robot.cameras.wrist_left.index_or_path=/dev/video0   --robot.cameras.wrist_left.width=640   --robot.cameras.wrist_left.height=480   --robot.cameras.wrist_left.fps=30   --robot.cameras.wrist_left.fourcc=MJPG   --robot.cameras.wrist_right.type=opencv   --robot.cameras.wrist_right.index_or_path=/dev/video2   --robot.cameras.wrist_right.width=640   --robot.cameras.wrist_right.height=480   --robot.cameras.wrist_right.fps=30   --robot.cameras.wrist_right.fourcc=MJPG   --n_episodes=1
+lerobot-eval   --policy.path=/home/ubuntu/techin517/data/phase1_dealing/policy/checkpoints/100000/pretrained_model   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.left_arm_id=gix-follower3   --robot.right_arm_id=gix-follower4   --robot.cameras.wrist_left.type=opencv   --robot.cameras.wrist_left.index_or_path=/dev/video0   --robot.cameras.wrist_left.width=640   --robot.cameras.wrist_left.height=480   --robot.cameras.wrist_left.fps=30   --robot.cameras.wrist_left.fourcc=MJPG   --robot.cameras.wrist_right.type=opencv   --robot.cameras.wrist_right.index_or_path=/dev/video2   --robot.cameras.wrist_right.width=640   --robot.cameras.wrist_right.height=480   --robot.cameras.wrist_right.fps=30   --robot.cameras.wrist_right.fourcc=MJPG   --n_episodes=1
+lerobot-record   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1   --robot.right_arm_port=/dev/ttyACM3   --robot.left_arm_id=gix-follower3   --robot.right_arm_id=gix-follower4   --robot.cameras.wrist_left.type=opencv   --robot.cameras.wrist_left.index_or_path=/dev/video0   --robot.cameras.wrist_left.width=640   --robot.cameras.wrist_left.height=480   --robot.cameras.wrist_left.fps=30   --robot.cameras.wrist_left.fourcc=MJPG   --robot.cameras.wrist_right.type=opencv   --robot.cameras.wrist_right.index_or_path=/dev/video2   --robot.cameras.wrist_right.width=640   --robot.cameras.wrist_right.height=480   --robot.cameras.wrist_right.fps=30   --robot.cameras.wrist_right.fourcc=MJPG   --policy.pretrained_path=/home/ubuntu/techin517/data/phase1_dealing/policy/checkpoints/100000/pretrained_model   --dataset.repo_id=aarony8881/phase1_dealing_eval   --dataset.root=/home/ubuntu/techin517/data/phase1_dealing_eval   --dataset.single_task="deal cards bimanual"   --num_episodes=1
+lerobot-record --config_path /home/ubuntu/techin517/lerobot/eval_config.yaml
+rm -rf /home/ubuntu/techin517/data/eval_phase1_dealing && lerobot-record --config_path /home/ubuntu/techin517/lerobot/eval_config.yaml
+lerobot-teleoperate   --teleop.type=bi_so100_leader   --teleop.left_arm_port=/dev/ttyACM0 --teleop.left_arm_id=gix-leader3   --teleop.right_arm_port=/dev/ttyACM2 --teleop.right_arm_id=gix-leader4   --robot.type=bi_so100_follower   --robot.left_arm_port=/dev/ttyACM1 --robot.left_arm_id=gix-follower3   --robot.right_arm_port=/dev/ttyACM3 --robot.right_arm_id=gix-follower4   --display_data=false
+sudo chmod a+rw /dev/video* /dev/ttyACM*
+lerobot-record --config_path /home/ubuntu/techin517/lerobot/right_deal_face_up_record.yaml
+rm -rf /home/ubuntu/techin517/data/right_deal_face_up
+lerobot-record --config_path /home/ubuntu/techin517/lerobot/right_deal_face_up_record.yaml
+lerobot-train   --policy.type=act   --dataset.repo_id=aarony8881/right_deal_face_up   --dataset.root=/home/ubuntu/techin517/data/right_deal_face_up   --output_dir=/home/ubuntu/techin517/data/right_deal_face_up/policy   --steps=100000   --batch_size=32   --num_workers=4   --policy.device=cuda   --policy.push_to_hub=false   --seed=42
+ros2 topic list
+[200~cd ~/techin517
+python -m lerobot.calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3
+lerobot.calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3
+[200~python -m lerobot.calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3~
+python -m lerobot.calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3
+lerobot-calibrate   --robot.type=so101_follower   --robot.port=/dev/ttyACM1   --robot.id=gix-follower3
+lerobot-calibrate   --robot.type=so101_leader   --robot.port=/dev/ttyACM0   --robot.id=gix-leader3
+lerobot-calibrate --robot.type=so101_leader --robot.port=/dev/ttyACM0 --robot.id=gix-leader3
+lerobot-calibrate --teleop.type=so101_leader --teleop.port=/dev/ttyACM0 --teleop.id=gix-leader3
+ros2 run soa_functions save_joint_states
+ros2 run soa_functions move_to_joint_states_server 
+ros2 run soa_functions save_joint_states
+ros2 run soa_functions move_to_joint_states_server 
+ros2 run soa_functions save_joint_states
+ros2 run soa_functions move_to_joint_states_server 
+ros2 run soa_functions save_joint_states
+ros2 run soa_functions move_to_joint_states_server 
+ros2 run soa_functions save_joint_states
+ros2 run soa_functions move_to_joint_states_server 
+ros2 run soa_functions save_joint_states
+ros2 run soa_functions move_to_joint_states_server 
+ros2 run soa_functions save_joint_states
+ros2 run soa_functions move_to_joint_states_server 
+cd ros2_ws/
+ros2 topic list
+colcon build
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+[200~cd ~/techin517/ros2_ws
+colcon build --symlink-install
+source install/setup.bash
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+ros2 launch soa_moveit_config soa_moveit_bringup.launch.py 
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+ros2 launch soa_moveit_config soa_moveit_bringup.launch.py 
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+ros2 launch soa_moveit_config soa_moveit_bringup.launch.py 
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+ros2 launch soa_moveit_config soa_moveit_bringup.launch.py 
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+ros2 launch soa_moveit_config soa_moveit_bringup.launch.py 
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+ros2 launch soa_moveit_config soa_moveit_bringup.launch.py 
+ros2 launch soa_bringup soa_bringup.launch.py leader:=true
+ros2 launch soa_moveit_config soa_moveit_bringup.launch.py 
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path:'/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+[200~ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 run soa_functions gripper_server 
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 run soa_functions gripper_server 
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 run soa_functions gripper_server 
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 run soa_functions gripper_server 
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 run soa_functions gripper_server 
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 run soa_functions gripper_server 
+ros2 service call /follower/save_joint_states soa_interfaces/srv/SaveJointStates "{csv_path: '/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv'}"
+ros2 run soa_functions gripper_server 
+ros2 run soa_apps go_to_joint_states --ros-args -p csv_path:=/home/ubuntu/techin517/ros2_ws/src/soa_ros2/joints.csv 
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 lifecycle set /rosetta_client configure
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 lifecycle set /rosetta_client configure
+[200~source ~/techin517/ros2_ws/install/setup.bash
+ros2 lifecycle set /rosetta_client configure
+v4l2-ctl --list-devices
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 lifecycle set /rosetta_client configure
+ros2 lifecycle set /rosetta_client activate
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 action send_goal /rosetta_client/run_policy rosetta_interfaces/action/RunPolicy "{prompt: 'deal face up'}"
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 action send_goal /rosetta_client/run_policy rosetta_interfaces/action/RunPolicy "{prompt: 'deal face up'}"
+source /opt/ros/humble/setup.bash && source ~/techin517/ros2_ws/install/setup.bash && ros2 action send_goal /run_policy rosetta_interfaces/action/RunPolicy "{prompt: 'deal face up'}" --feedback
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 launch rosetta rosetta_client_launch.py     contract_path:=/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_bringup/rosetta_contracts/right_arm/deal_face_up.yaml     pretrained_name_or_path:=/home/ubuntu/techin517/data/right_deal_face_up/policy/checkpoints/100000/pretrained_model     policy_type:=act     configure:=false activate:=false
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 launch rosetta rosetta_client_launch.py     contract_path:=/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_bringup/rosetta_contracts/right_arm/deal_face_up_single_arm.yaml     pretrained_name_or_path:=/home/ubuntu/techin517/data/right_deal_face_up/policy/checkpoints/100000/pretrained_model     policy_type:=act     configure:=false activate:=false
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 lifecycle set /rosetta_client configure
+ros2 lifecycle set /rosetta_client activate
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 lifecycle set /rosetta_client activate
+source ~/techin517/ros2_ws/install/setup.bash
+ros2 lifecycle set /rosetta_client configure
+ros2 lifecycle set /rosetta_client activate
+conda deactivate && source /opt/ros/humble/setup.bash && source ~/techin517/ros2_ws/install/setup.bash && export PYTHONPATH=/home/ubuntu/techin517/ros2_ws/src/lerobot-robot-rosetta:/home/ubuntu/.local/lib/python3.10/site-packages:$PYTHONPATH && export HF_HOME=/home/ubuntu/techin517/huggingface && ros2 launch rosetta rosetta_client_launch.py     contract_path:=/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_bringup/rosetta_contracts/right_arm/deal_face_up_single_arm.yaml     pretrained_name_or_path:=/home/ubuntu/techin517/data/right_deal_face_up/policy/checkpoints/100000/pretrained_model     policy_type:=act
+source /opt/ros/humble/setup.bash && source ~/techin517/ros2_ws/install/setup.bash && export PYTHONPATH=/home/ubuntu/techin517/ros2_ws/src/lerobot-robot-rosetta:/home/ubuntu/.local/lib/python3.10/site-packages:$PYTHONPATH && export HF_HOME=/home/ubuntu/techin517/huggingface && ros2 launch rosetta rosetta_client_launch.py     contract_path:=/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_bringup/rosetta_contracts/right_arm/deal_face_up_single_arm.yaml     pretrained_name_or_path:=/home/ubuntu/techin517/data/right_deal_face_up/policy/checkpoints/100000/pretrained_model     policy_type:=act
+source ~/techin517/ros2_ws/install/setup.bash && ros2 lifecycle set /rosetta_client configure && ros2 lifecycle set /rosetta_client activate
+ls -la /dev/video6
+v4l2-ctl -d /dev/video6 --list-formats-ext 2>/dev/null | head -5
+ls -la /dev/video6
+source ~/techin517/ros2_ws/install/setup.bash && ros2 topic hz /follower/wrist_cam/image_raw/compressed
+ls -la /dev/video6
+v4l2-ctl -d /dev/video6 --list-formats-ext 2>/dev/null | head -5
+sudo chmod a+rw /dev/video* /dev/ttyACM*
+ls -la /dev/video6
+v4l2-ctl -d /dev/video6 --list-formats-ext 2>/dev/null | head -5
+ffplay /dev/video6
+ffplay /dev/video8
+ffplay /dev/video0
+ffplay /dev/video2
+source /opt/ros/humble/setup.bash && source ~/techin517/ros2_ws/install/setup.bash && export PYTHONPATH=/home/ubuntu/techin517/ros2_ws/src/lerobot-robot-rosetta:/home/ubuntu/.local/lib/python3.10/site-packages:$PYTHONPATH && export HF_HOME=/home/ubuntu/techin517/huggingface && ros2 launch rosetta rosetta_client_launch.py contract_path:=/home/ubuntu/techin517/ros2_ws/src/soa_ros2/soa_bringup/rosetta_contracts/right_arm/deal_face_up_single_arm.yaml pretrained_name_or_path:=/home/ubuntu/techin517/data/right_deal_face_up/policy/checkpoints/100000/pretrained_model policy_type:=act configure:=false activate:=false

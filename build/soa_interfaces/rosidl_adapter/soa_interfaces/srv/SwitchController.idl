@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from soa_interfaces/srv/SwitchController.srv
+// generated code does not contain a copyright notice
+
+
+module soa_interfaces {
+  module srv {
+    struct SwitchController_Request {
+      @verbatim (language="comment", text=
+        "'jtc' or 'forward'")
+      string controller_type;
+    };
+    struct SwitchController_Response {
+      boolean success;
+
+      string current_controller;
+    };
+  };
+};

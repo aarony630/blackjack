@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: hand_eye_calibration
+Version: 0.0.0
+Summary: Minimal ROS2 hand-eye calibration package
+Maintainer: TODO
+Maintainer-email: todo@todo.todo
+License: TODO: License declaration
+License-File: LICENSE.md
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: license-file
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

@@ -1,0 +1,51 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from rosetta_interfaces/srv/StartHILEpisode.srv
+// generated code does not contain a copyright notice
+
+
+module rosetta_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request — mirrors ManageEpisode goal")
+    struct StartHILEpisode_Request {
+      @verbatim (language="comment", text=
+        "Task description for the episode")
+      string prompt;
+
+      @verbatim (language="comment", text=
+        "Max episode duration (0.0 = use contract default)")
+      double max_duration_s;
+
+      @verbatim (language="comment", text=
+        "Reward threshold for auto-success (0.0 = disabled)")
+      double success_reward_threshold;
+    };
+    @verbatim (language="comment", text=
+      "Response — mirrors ManageEpisode result")
+    struct StartHILEpisode_Response {
+      @verbatim (language="comment", text=
+        "Whether the episode completed successfully")
+      boolean success;
+
+      @verbatim (language="comment", text=
+        "Error details or success info")
+      string message;
+
+      @verbatim (language="comment", text=
+        "Path to the recorded rosbag")
+      string bag_path;
+
+      @verbatim (language="comment", text=
+        "Last reward value at episode end")
+      double final_reward;
+
+      @verbatim (language="comment", text=
+        "Total messages recorded")
+      int32 messages_written;
+
+      @verbatim (language="comment", text=
+        "\"timeout\" | \"human_stop\" | \"reward_threshold\" | \"cancelled\"")
+      string termination_reason;
+    };
+  };
+};

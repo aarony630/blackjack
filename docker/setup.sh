@@ -24,7 +24,7 @@ for video_dev in /dev/video*; do
 done
 
 # Link huggingface cache to persistent storage
-PERSISTENT_HF_DIR="/home/ubuntu/techin517/huggingface"
+PERSISTENT_HF_DIR="/home/ubuntu/techin517_final/huggingface"
 HF_CACHE_DIR="/home/ubuntu/.cache/huggingface"
 
 # Create parent directory if it doesn't exist
@@ -47,14 +47,17 @@ else
     ln -s "$PERSISTENT_HF_DIR" "$HF_CACHE_DIR"
 fi
 
+# install claude code
+npm install -g @anthropic-ai/claude-code
+
 # install lerobot
 source /home/ubuntu/.bashrc
-cd /home/ubuntu/techin517/third_party/lerobot
+cd /home/ubuntu/techin517_final/third_party/lerobot
 pip install 'lerobot[all]'
 pip uninstall torch torchvision torchaudio -y
 pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128
 
 # build ros
-cd /home/ubuntu/techin517/ros2_ws/src/
-bash /home/ubuntu/techin517/ros2_ws/src/soa_ros2/build.sh
+cd /home/ubuntu/techin517_final/ros2_ws/src/
+bash /home/ubuntu/techin517_final/ros2_ws/src/soa_ros2/build.sh
 source /home/ubuntu/.bashrc

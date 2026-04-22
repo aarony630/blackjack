@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from rosetta_interfaces/srv/StartRecording.srv
+// generated code does not contain a copyright notice
+
+
+module rosetta_interfaces {
+  module srv {
+    struct StartRecording_Request {
+      @verbatim (language="comment", text=
+        "Description of this demonstration episode")
+      string prompt;
+    };
+    struct StartRecording_Response {
+      @verbatim (language="comment", text=
+        "Whether recording was started")
+      boolean accepted;
+
+      @verbatim (language="comment", text=
+        "Error details or confirmation")
+      string message;
+    };
+  };
+};

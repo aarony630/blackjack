@@ -1,0 +1,74 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from rosetta_interfaces/action/ManageEpisode.action
+// generated code does not contain a copyright notice
+
+
+module rosetta_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct ManageEpisode_Goal {
+      @verbatim (language="comment", text=
+        "Task description for the episode")
+      string prompt;
+
+      @verbatim (language="comment", text=
+        "Max episode duration (0.0 = use contract default)")
+      double max_duration_s;
+
+      @verbatim (language="comment", text=
+        "Reward threshold for auto-success (0.0 = disabled)")
+      double success_reward_threshold;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct ManageEpisode_Result {
+      @verbatim (language="comment", text=
+        "Whether the episode completed successfully")
+      boolean success;
+
+      @verbatim (language="comment", text=
+        "Error details or success info")
+      string message;
+
+      @verbatim (language="comment", text=
+        "Path to the recorded rosbag")
+      string bag_path;
+
+      @verbatim (language="comment", text=
+        "Last reward value at episode end")
+      double final_reward;
+
+      @verbatim (language="comment", text=
+        "Total messages recorded")
+      int32 messages_written;
+
+      @verbatim (language="comment", text=
+        "\"timeout\" | \"human_stop\" | \"reward_threshold\" | \"cancelled\"")
+      string termination_reason;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct ManageEpisode_Feedback {
+      @verbatim (language="comment", text=
+        "Seconds since episode start")
+      double elapsed_s;
+
+      @verbatim (language="comment", text=
+        "Latest reward value")
+      double current_reward;
+
+      @verbatim (language="comment", text=
+        "\"policy\" | \"teleop\"")
+      string control_source;
+
+      @verbatim (language="comment", text=
+        "\"starting\" | \"running\" | \"stopping\"")
+      string status;
+
+      @verbatim (language="comment", text=
+        "Messages recorded so far")
+      int32 messages_written;
+    };
+  };
+};

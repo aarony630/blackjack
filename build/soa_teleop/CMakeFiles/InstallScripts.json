@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ubuntu/techin517/build/soa_teleop/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

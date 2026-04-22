@@ -1,0 +1,3 @@
+[console_scripts]
+aruco_code_tracker = aruco_tracker_ros2.aruco_code_tracker:main
+aruco_cube_tracker = aruco_tracker_ros2.aruco_cube_tracker:main

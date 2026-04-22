@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ubuntu/techin517/build/pymoveit2/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
